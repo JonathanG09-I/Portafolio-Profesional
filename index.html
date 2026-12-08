@@ -9,32 +9,51 @@
     <title>Mi Portafolio | Informática</title>
 
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
 
-    <!-- Navegación -->
-    <header class="header">
-        <nav class="navbar container">
+            <!-- NAVEGACIÓN -->
+        <header class="header">
+            <nav class="navbar container">
 
-            <a href="#inicio" class="logo">JG<span>.</span></a>
+                <a href="#inicio" class="logo">JG<span>.</span></a>
 
-            <ul class="nav-links">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#sobre-mi">Sobre mí</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#experiencias">Experiencias</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#certificaciones">Certificaciones</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio" data-i18n="nav.home">Inicio</a></li>
+                    <li><a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+                    <li><a href="#habilidades" data-i18n="nav.skills">Habilidades</a></li>
+                    <li><a href="#experiencias" data-i18n="nav.experience">Experiencias</a></li>
+                    <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+                    <li><a href="#certificaciones" data-i18n="nav.certifications">Certificaciones</a></li>
+                    <li><a href="#footer" data-i18n="nav.contact">Contacto</a></li>
+                </ul>
 
-            <button class="language-btn" id="languageBtn">
-                EN
-            </button>
+                <div class="header-controls">
 
-        </nav>
-    </header>
+                    <button class="theme-btn" id="themeBtn"
+                            aria-label="Activar modo claro"
+                            title="Cambiar tema">
+                    </button>
+
+                    <button class="language-btn" id="languageBtn"
+                            aria-label="Change language">
+                        EN
+                    </button>
+
+                    <button class="menu-btn" id="menuBtn"
+                            aria-label="Abrir menú"
+                            aria-expanded="false"
+                            aria-controls="navLinks">
+                        <i class="fas fa-bars"></i>
+                    </button>
+
+                </div>
+
+            </nav>
+        </header>
 
     <!-- Presentación principal -->
     <main>
@@ -43,33 +62,37 @@
 
             <div class="hero-content">
 
-                <p class="eyebrow">
+                <p class="eyebrow" data-i18n="hero.eyebrow">
                     PORTAFOLIO PROFESIONAL
                 </p>
 
                 <h1>
-                    Hola, soy <span>Jonathan González</span>
+                    <span class="hero-greeting" data-i18n="hero.greeting">Hola, soy</span>
+                    <span>Jonathan González</span>
                 </h1>
 
-                <h2>
-                    Próximo a graduarme como Bachiller en Informática
+                <h2 data-i18n="hero.subtitle">
+                    Bachiller en Informática | Desarrollo de Software
                 </h2>
 
-                <p class="hero-description">
-                    Me interesa la tecnología, la programación y el
-                    desarrollo de soluciones digitales. Este espacio
-                    reúne mi formación, habilidades, proyectos y
-                    experiencias.
+                <p class="hero-description" data-i18n="hero.description">
+                    Soy Bachiller en Informática, interesado en la programación,
+                    el desarrollo de software y la tecnología. En este espacio
+                    comparto mi formación, conocimientos, proyectos y experiencias.
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#proyectos" class="btn btn-primary">
+
+                    <a href="#proyectos" class="btn btn-primary"
+                    data-i18n="hero.projects">
                         Ver proyectos
                     </a>
 
-                    <a href="#sobre-mi" class="btn btn-secondary">
+                    <a href="#sobre-mi" class="btn btn-secondary"
+                    data-i18n="hero.more">
                         Conocer más
                     </a>
+
                 </div>
 
             </div>
@@ -77,7 +100,9 @@
             <div class="hero-decoration">
                 <div class="decoration-card">
                     <span>&lt;/&gt;</span>
-                    <p>Learning · Building · Growing</p>
+                    <p data-i18n="hero.decoration">
+                        Aprender · Crear · Crecer
+                    </p>
                 </div>
             </div>
 
@@ -85,499 +110,723 @@
 
         <!-- Sobre mí -->
         
-<section id="sobre-mi" class="section container">
+        <section id="sobre-mi" class="section container">
 
-    <p class="eyebrow">CONÓCEME</p>
+            <p class="eyebrow" data-i18n="about.eyebrow">CONÓCEME</p>
 
-    <h2>Sobre mí</h2>
+            <h2 data-i18n="about.title">Sobre mí</h2>
 
-    <div class="about-content">
+            <div class="about-content">
 
-        <div class="about-text">
-            <p>
-                Soy próximo a graduarme como Bachiller en Informática,
-                con formación en programación, herramientas ofimáticas
-                y tecnologías digitales.
+                <div class="about-text">
+
+                    <p data-i18n="about.p1">
+                        Soy Bachiller en Informática, interesado en la programación,
+                        el desarrollo de software y las tecnologías digitales.
+                    </p>
+
+                    <p data-i18n="about.p2">
+                        Durante mi formación adquirí conocimientos en Python,
+                        desarrollo web y herramientas de Microsoft Office.
+                        También completé el programa ¡Supérate!, donde participé
+                        en actividades tecnológicas y proyectos colaborativos.
+                    </p>
+
+                    <p data-i18n="about.p3">
+                        Formé parte del desarrollo de Carthy, una plataforma
+                        de bienestar estudiantil, donde desempeñé el rol de
+                        Project Manager y asumí responsabilidades en el área técnica.
+                        Además, realicé prácticas profesionales en soporte técnico,
+                        fortaleciendo mis conocimientos en un entorno laboral.
+                    </p>
+
+                </div>
+
+                <div class="about-card">
+
+                    <h3 data-i18n="about.education">Formación académica</h3>
+
+                    <div class="about-item">
+                        <span class="about-label" data-i18n="about.level">
+                            Nivel académico
+                        </span>
+                        <strong data-i18n="about.degree">Bachiller en Informática</strong>
+                        <small data-i18n="about.graduated">Graduado</small>
+                    </div>
+
+                    <div class="about-item">
+                        <span class="about-label" data-i18n="about.additional">
+                            Formación complementaria
+                        </span>
+                        <strong data-i18n="about.program">Programa ¡Supérate!</strong>
+                        <small data-i18n="about.completed">Programa completado</small>
+                    </div>
+
+                    <div class="about-item">
+                        <span class="about-label" data-i18n="about.language">
+                            Idioma
+                        </span>
+                        <strong data-i18n="about.english">Inglés B1</strong>
+                        <small data-i18n="about.levelIntermediate">Nivel intermedio</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Habilidades -->
+
+        <section id="habilidades" class="section container">
+            <p class="eyebrow" data-i18n="skills.eyebrow">CONOCIMIENTOS</p>
+
+            <h2 data-i18n="skills.title">Habilidades técnicas</h2>
+
+            <p class="section-description" data-i18n="skills.description">
+                Herramientas, tecnologías y conocimientos adquiridos
+                durante mi formación académica y experiencia en proyectos.
             </p>
 
-            <p>
-                Durante mis tres años en el programa ¡Supérate!,
-                he fortalecido mis conocimientos técnicos, participado
-                en proyectos tecnológicos y desarrollado habilidades
-                de liderazgo, comunicación y trabajo en equipo.
-            </p>
+            <div class="skills-grid">
 
-            <p>
-                Me interesa continuar aprendiendo, explorar nuevas
-                tecnologías y desarrollar soluciones que aporten valor.
-            </p>
-        </div>
+                <article class="skill-card">
+                    <div class="skill-icon">&lt;/&gt;</div>
+                    <h3 data-i18n="skills.programming.title">Programación</h3>
+                    <p data-i18n="skills.programming.description">
+                        Fundamentos de programación y desarrollo de aplicaciones.
+                    </p>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>Flet</span>
+                        <span>Django</span>
+                    </div>
+                </article>
 
-        <div class="about-card">
+                <article class="skill-card">
+                    <div class="skill-icon">WEB</div>
+                    <h3 data-i18n="skills.web.title">Desarrollo web</h3>
+                    <p data-i18n="skills.web.description">
+                        Conocimientos en creación de sitios y aplicaciones web.
+                    </p>
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                    </div>
+                </article>
 
-            <h3>Formación académica</h3>
+                <article class="skill-card">
+                    <div class="skill-icon">EX</div>
+                    <h3 data-i18n="skills.office.title">Ofimática</h3>
+                    <p data-i18n="skills.office.description">
+                        Gestión de datos, documentos y presentaciones.
+                    </p>
+                    <div class="skill-tags">
+                        <span>Microsoft Excel</span>
+                        <span>Word</span>
+                        <span>PowerPoint</span>
+                    </div>
+                </article>
 
-            <div class="about-item">
-                <span class="about-label">Nivel académico</span>
-                <strong>Bachiller en Informática</strong>
-                <small>Próximo a graduarme</small>
+                <article class="skill-card">
+                    <div class="skill-icon">UI</div>
+                    <h3 data-i18n="skills.design.title">Diseño digital</h3>
+                    <p data-i18n="skills.design.description">
+                        Creación de recursos gráficos y prototipos de interfaces.
+                    </p>
+                    <div class="skill-tags">
+                        <span>Canva</span>
+                        <span>Figma</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">DEV</div>
+                    <h3 data-i18n="skills.tools.title">Herramientas de desarrollo</h3>
+                    <p data-i18n="skills.tools.description">
+                        Entornos de programación y control de versiones.
+                    </p>
+                    <div class="skill-tags">
+                        <span>VS Code</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Firebase</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">IT</div>
+                    <h3 data-i18n="skills.support.title">Soporte técnico</h3>
+                    <p data-i18n="skills.support.description">
+                        Asistencia, mantenimiento y configuración de equipos informáticos.
+                    </p>
+                    <div class="skill-tags">
+                        <span data-i18n="skills.support.tag1">Diagnóstico</span>
+                        <span data-i18n="skills.support.tag2">Mantenimiento</span>
+                        <span>Impresoras</span>
+                        <span data-i18n="skills.support.tag4">Soporte a dispositivos</span>
+                    </div>
+                </article>
+
             </div>
-
-            <div class="about-item">
-                <span class="about-label">Formación complementaria</span>
-                <strong>Programa ¡Supérate!</strong>
-                <small>3 años de formación</small>
-            </div>
-
-            <div class="about-item">
-                <span class="about-label">Idioma</span>
-                <strong>Inglés B1</strong>
-                <small>Nivel intermedio</small>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-        
-<section id="habilidades" class="section container">
-
-    <p class="eyebrow">CONOCIMIENTOS</p>
-
-    <h2>Habilidades técnicas</h2>
-
-    <p class="section-description">
-        Herramientas, tecnologías y conocimientos adquiridos
-        durante mi formación académica y experiencia en proyectos.
-    </p>
-
-    <div class="skills-grid">
-
-        <article class="skill-card">
-            <div class="skill-icon">&lt;/&gt;</div>
-            <h3>Programación</h3>
-            <p>Desarrollo de programas y aplicaciones.</p>
-            <div class="skill-tags">
-                <span>Python</span>
-                <span>C++</span>
-                <span>Django</span>
-                <span>Flet</span>
-            </div>
-        </article>
-
-        <article class="skill-card">
-            <div class="skill-icon">WEB</div>
-            <h3>Desarrollo web</h3>
-            <p>Creación de sitios e interfaces web.</p>
-            <div class="skill-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>React</span>
-                <span>Tailwind CSS</span>
-            </div>
-        </article>
-
-        <article class="skill-card">
-            <div class="skill-icon">EX</div>
-            <h3>Ofimática</h3>
-            <p>Gestión de información y documentos.</p>
-            <div class="skill-tags">
-                <span>Excel 365</span>
-                <span>Word</span>
-                <span>PowerPoint</span>
-            </div>
-        </article>
-
-        <article class="skill-card">
-            <div class="skill-icon">UI</div>
-            <h3>Diseño y prototipado</h3>
-            <p>Diseño de recursos e interfaces digitales.</p>
-            <div class="skill-tags">
-                <span>Canva</span>
-                <span>Figma</span>
-            </div>
-        </article>
-
-        <article class="skill-card">
-            <div class="skill-icon">DEV</div>
-            <h3>Herramientas de desarrollo</h3>
-            <p>Entornos de programación y control de versiones.</p>
-            <div class="skill-tags">
-                <span>VS Code</span>
-                <span>Git</span>
-                <span>GitHub</span>
-                <span>Firebase</span>
-            </div>
-        </article>
-
-    </div>
-
-</section>
+        </section>
 
 
 <!-- EXPERIENCIAS -->
 
-<!-- EXPERIENCIAS Y ACTIVIDADES -->
-<section id="experiencias" class="section">
+
+<!-- EXPERIENCIA PROFESIONAL -->
+
+<section id="experiencia-profesional" class="section">
     <div class="container">
 
-        <span class="section-tag">TRAYECTORIA</span>
+        <span class="section-tag" data-i18n="work.eyebrow">TRAYECTORIA LABORAL</span>
 
-        <h2 class="section-title">
-            Experiencias y actividades
-        </h2>
+        <h2 class="section-title" data-i18n="work.title">Experiencia profesional</h2>
 
-        <p class="section-description">
-            A lo largo de mi formación he participado en diferentes
-            experiencias que han contribuido a mi desarrollo académico,
-            tecnológico y personal.
+        <p class="section-description" data-i18n="work.description">
+            Experiencias adquiridas durante mis prácticas profesionales,
+            aplicando conocimientos informáticos en un entorno laboral.
         </p>
 
-        <!-- Contexto del programa -->
-        <div class="experience-program">
-            <span class="experience-program-label">
-                PROGRAMA DE FORMACIÓN
-            </span>
-
-            <h3>¡Supérate!</h3>
-
-            <p>
-                Durante tres años he formado parte del programa
-                ¡Supérate!, participando en espacios de aprendizaje,
-                actividades tecnológicas y experiencias de desarrollo
-                personal y profesional.
-            </p>
-        </div>
-
-        <!-- Actividades -->
         <div class="experience-grid">
 
-            <!-- Hackathon -->
             <article class="experience-card">
-                <div class="experience-icon">&lt;/&gt;</div>
+                <span class="experience-category" data-i18n="work.internship">Práctica profesional</span>
 
-                <span class="experience-category">
-                    Evento tecnológico
-                </span>
-
-                <h3>Hackathon</h3>
+                <h3>J. Cain Logistics</h3>
 
                 <p>
-                    Participación en una experiencia tecnológica
-                    enfocada en la innovación, la creatividad y
-                    el desarrollo de ideas.
+                    <strong data-i18n="work.department">Departamento:</strong>
+                    <span data-i18n="work.support">Soporte Técnico</span>
+                </p>
+
+                <p>
+                    <strong data-i18n="work.period">Periodo:</strong>
+                    <span data-i18n="work.period1">Enero 2026</span>
+                </p>
+
+                <p data-i18n="work.description1">
+                    Participé en actividades de asistencia y soporte informático.
+                    Mi principal responsabilidad fue la instalación de software,
+                    especialmente antivirus y soluciones de seguridad Endpoint.
+                    También colaboré en otras tareas de soporte técnico y
+                    configuración de equipos informáticos.
                 </p>
             </article>
 
-            <!-- Expo Tech -->
             <article class="experience-card">
-                <div class="experience-icon">IT</div>
+                <span class="experience-category" data-i18n="work.internship">Práctica profesional</span>
 
-                <span class="experience-category">
-                    Evento tecnológico
-                </span>
-
-                <h3>Expo Tech</h3>
+                <h3>J. Cain Logistics</h3>
 
                 <p>
-                    Participación en un espacio de exposición y
-                    acercamiento a proyectos, herramientas y
-                    soluciones tecnológicas.
+                    <strong data-i18n="work.department">Departamento:</strong>
+                    <span data-i18n="work.support">Soporte Técnico</span>
                 </p>
-            </article>
-
-            <!-- Expo de Logros -->
-            <article class="experience-card">
-                <div class="experience-icon">★</div>
-
-                <span class="experience-category">
-                    Evento académico
-                </span>
-
-                <h3>Expo de Logros</h3>
 
                 <p>
-                    Participación en una actividad de presentación
-                    y exposición de aprendizajes y proyectos
-                    desarrollados durante la formación.
+                    <strong data-i18n="work.period">Periodo:</strong>
+                    <span data-i18n="work.period2">Octubre – diciembre 2026</span>
+                </p>
+
+                <p data-i18n="work.description2">
+                    Participé en actividades de diagnóstico y mantenimiento
+                    de computadoras, instalación y configuración de impresoras,
+                    configuración de carpetas compartidas en red, soporte a
+                    dispositivos PDT y resolución de incidencias técnicas.
                 </p>
             </article>
 
         </div>
     </div>
 </section>
+
+
+
+
+<!-- EXPERIENCIAS Y ACTIVIDADES -->
+
+    <section id="experiencias" class="section">
+        <div class="container">
+
+            <span class="section-tag" data-i18n="activities.eyebrow">TRAYECTORIA</span>
+
+            <h2 class="section-title" data-i18n="activities.title">Experiencias y actividades</h2>
+
+            <p class="section-description" data-i18n="activities.description">
+                A lo largo de mi formación he participado en diferentes
+                experiencias que han contribuido a mi desarrollo académico,
+                tecnológico y personal.
+            </p>
+
+            <div class="experience-program">
+
+                <span class="experience-program-label" data-i18n="activities.programLabel">
+                    PROGRAMA DE FORMACIÓN
+                </span>
+
+                <h3>¡Supérate!</h3>
+
+                <p data-i18n="activities.programDescription">
+                    Durante tres años formé parte del programa ¡Supérate!,
+                    donde fortalecí mis conocimientos tecnológicos y habilidades personales.
+                    Participé en actividades académicas, eventos tecnológicos y proyectos
+                    colaborativos que contribuyeron a mi desarrollo académico y profesional.
+                </p>
+
+            </div>
+
+            <div class="experience-grid">
+
+                <article class="experience-card">
+                    <div class="experience-icon">&lt;/&gt;</div>
+
+                    <span class="experience-category" data-i18n="activities.technologyEvent">
+                        Evento tecnológico
+                    </span>
+
+                    <h3>Hackathon</h3>
+
+                    <p data-i18n="activities.hackathon">
+                        Participé en una experiencia de desarrollo colaborativo enfocada
+                        en la resolución de problemas, donde puse en práctica mis
+                        conocimientos tecnológicos, la creatividad y el trabajo en equipo
+                        para desarrollar ideas y soluciones.
+                    </p>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-icon">IT</div>
+
+                    <span class="experience-category" data-i18n="activities.technologyEvent">
+                        Evento tecnológico
+                    </span>
+
+                    <h3>Expo Tech</h3>
+
+                    <p data-i18n="activities.expoTech">
+                        Participé junto con mi equipo en la presentación de Carthy,
+                        mostrando su funcionamiento y explicando sus principales
+                        características a visitantes, estudiantes y docentes de
+                        otros centros ¡Supérate!.
+                    </p>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-icon">★</div>
+
+                    <span class="experience-category" data-i18n="activities.academicEvent">
+                        Evento académico
+                    </span>
+
+                    <h3>Expo de Logros</h3>
+
+                    <p data-i18n="activities.expoAchievements">
+                        Participé en la Expo de Logros del programa ¡Supérate!,
+                        un espacio donde compartí los aprendizajes y conocimientos
+                        adquiridos durante mi formación, junto con otros estudiantes
+                        del programa.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
 
 
 
         <!-- Proyectos -->
         
-<section id="proyectos" class="section container">
 
-    <p class="eyebrow">MI TRABAJO</p>
+        <section id="proyectos" class="section container">
 
-    <h2>Proyectos destacados</h2>
+            <p class="eyebrow" data-i18n="projects.eyebrow">MI TRABAJO</p>
 
-    <p class="section-description">
-        Una muestra de los proyectos en los que he participado,
-        aplicando mis conocimientos y habilidades tecnológicas.
-    </p>
+            <h2 data-i18n="projects.title">Proyectos destacados</h2>
 
-    <div class="projects-grid">
-
-        <article class="project-card project-featured">
-
-            <div class="project-header">
-                <span class="project-category">PROYECTO PRINCIPAL</span>
-                <span class="project-number">01</span>
-            </div>
-
-            <div class="project-content">
-
-                <h3>Carthy</h3>
-
-                <p class="project-description">
-                    Plataforma digital de bienestar estudiantil
-                    enfocada en la escucha activa, el acompañamiento
-                    y el acceso a herramientas de bienestar para
-                    comunidades educativas.
-                </p>
-
-                
-            <div class="project-details">
-
-                <div>
-                    <span>Mi rol</span>
-                    <strong>Project Manager</strong>
-                </div>
-
-                <div>
-                    <span>Equipo</span>
-                    <strong>7 integrantes</strong>
-                </div>
-
-                <div>
-                    <span>Gestión del proyecto</span>
-                    <strong>Planificación y coordinación</strong>
-                </div>
-
-                <div>
-                    <span>Participación técnica</span>
-                    <strong>Desarrollo de software</strong>
-                </div>
-
-            </div>
-
-
-            <div class="project-contribution">
-
-                <h4>Mi contribución</h4>
-
-                <p>
-                    Participé en la planificación, organización y coordinación
-                    del equipo, además de involucrarme directamente en el
-                    desarrollo de la plataforma y la implementación de sus
-                    funcionalidades.
-                </p>
-
-            </div>
-
-
-
-                <h4>Tecnologías del proyecto</h4>
-
-                <div class="skill-tags">
-                    <span>Python</span>
-                    <span>Django</span>
-                    <span>React</span>
-                    <span>Tailwind CSS</span>
-                    <span>Firebase</span>
-                    <span>Figma</span>
-                    <span>GitHub</span>
-                </div>
-
-            </div>
-
-        </article>
-
-        <article class="project-card project-placeholder">
-
-            <div class="project-header">
-                <span class="project-category">OTROS PROYECTOS</span>
-                <span class="project-number">02</span>
-            </div>
-
-            <div class="project-content">
-                <h3>Próximamente</h3>
-
-                <p class="project-description">
-                    Aquí agregaré otros proyectos, ejercicios
-                    y trabajos realizados durante mi formación.
-                </p>
-            </div>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- Certificaciones -->
-
-<section class="certifications section" id="certificaciones">
-    <div class="container">
-
-        <div class="section-header">
-            <span class="section-subtitle">FORMACIÓN</span>
-            <h2>Certificaciones</h2>
-            <p>Credenciales que respaldan mis conocimientos y formación técnica.</p>
-        </div>
-
-        
-                
-<div class="certifications-grid">
-
-    <!-- Excel Associate -->
-    <div class="certification-card">
-        <div class="certification-info">
-            <a href="assets/certifications/excel-associate.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="certificate-link">
-                Ver certificado PDF ↗
-            </a>
-            <span class="certification-type">MICROSOFT</span>
-            <h3>MOS Excel Associate</h3>
-            <p>Microsoft 365 Apps</p>
-            <span class="certification-status completed">Completado</span>
-            <a href="https://www.credly.com/badges/da1f9318-8cc8-43b3-864e-5f835178b16b"
-               target="_blank" rel="noopener noreferrer">
-                Ver credencial ↗
-            </a>
-        </div>
-
-        <div class="badge-embed">
-            <div data-iframe-width="150"
-                 data-iframe-height="270"
-                 data-share-badge-id="da1f9318-8cc8-43b3-864e-5f835178b16b"
-                 data-share-badge-host="https://www.credly.com">
-            </div>
-        </div>
-    </div>
-
-    <!-- Excel Expert -->
-    
-    <!-- Excel Expert -->
-    <div class="certification-card">
-        <div class="certification-info">
-            <a href="assets/certifications/excel-expert.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="certificate-link">
-                Ver certificado PDF ↗
-            </a>
-
-            <span class="certification-type">MICROSOFT</span>
-            <h3>MOS Excel Expert</h3>
-            <p>Microsoft 365 Apps</p>
-
-            <span class="certification-status completed">
-                Completado
-            </span>
-
-            <a href="https://www.credly.com/badges/c161842a-e434-42a2-b18a-820a3d9d8acb"
-            target="_blank"
-            rel="noopener noreferrer">
-                Ver credencial ↗
-            </a>
-        </div>
-
-        <div class="badge-embed">
-            <div data-iframe-width="150"
-                data-iframe-height="270"
-                data-share-badge-id="c161842a-e434-42a2-b18a-820a3d9d8acb"
-                data-share-badge-host="https://www.credly.com">
-            </div>
-        </div>
-    </div>
-
-
-    <!-- Python Essentials 1 -->
-    <div class="certification-card">
-        <div class="certification-info">
-            <a href="assets/certifications/python-essentials-1.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="certificate-link">
-                Ver certificado PDF ↗
-            </a>
-            <span class="certification-type">CISCO NETWORKING ACADEMY</span>
-            <h3>Python Essentials 1</h3>
-            <p>Fundamentos de programación con Python</p>
-            <span class="certification-status completed">Completado</span>
-            <a href="https://www.credly.com/badges/1a4d798d-6e28-4f9c-a42b-0a2de3118428"
-               target="_blank" rel="noopener noreferrer">
-                Ver credencial ↗
-            </a>
-        </div>
-
-        <div class="badge-embed">
-            <div data-iframe-width="150"
-                 data-iframe-height="270"
-                 data-share-badge-id="1a4d798d-6e28-4f9c-a42b-0a2de3118428"
-                 data-share-badge-host="https://www.credly.com">
-            </div>
-        </div>
-    </div>
-
-    <!-- Python Essentials 2 -->
-    <div class="certification-card">
-        <div class="certification-info">
-            <span class="certification-type">CISCO NETWORKING ACADEMY</span>
-            <h3>Python Essentials 2</h3>
-            <p>Continuación de la formación en Python</p>
-            <span class="certification-status in-progress">En curso</span>
-        </div>
-
-        <div class="badge-placeholder">
-            <span>PE2</span>
-        </div>
-    </div>
-
-</div>
-
-    </div>
-</section>
-
-
-        <!-- Contacto -->
-        <section id="contacto" class="section container">
-            <p class="eyebrow">CONECTEMOS</p>
-            <h2>Contacto</h2>
-            <p>
-                Próximamente agregaremos mis medios de contacto.
+            <p class="section-description" data-i18n="projects.description">
+                Una muestra de los proyectos en los que he participado,
+                aplicando mis conocimientos y habilidades tecnológicas.
             </p>
+
+            <div class="projects-grid">
+
+                <article class="project-card project-featured">
+
+                    <div class="project-header">
+                        <span class="project-category" data-i18n="projects.mainProject">
+                            PROYECTO PRINCIPAL
+                        </span>
+                        <span class="project-number">01</span>
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>Carthy</h3>
+
+                        <p class="project-description" data-i18n="projects.carthyDescription">
+                            Plataforma digital de bienestar estudiantil enfocada en
+                            la escucha activa, el acompañamiento y el acceso a
+                            herramientas de bienestar para comunidades educativas.
+                        </p>
+
+                        <div class="project-details">
+
+                            <div>
+                                <span data-i18n="projects.role">Mi rol</span>
+                                <strong>Project Manager</strong>
+                            </div>
+
+                            <div>
+                                <span data-i18n="projects.team">Equipo</span>
+                                <strong data-i18n="projects.members">7 integrantes</strong>
+                            </div>
+
+                            <div>
+                                <span data-i18n="projects.management">Gestión del proyecto</span>
+                                <strong data-i18n="projects.coordination">Planificación y coordinación</strong>
+                            </div>
+
+                            <div>
+                                <span data-i18n="projects.technical">Participación técnica</span>
+                                <strong data-i18n="projects.development">Desarrollo de software</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="project-contribution">
+
+                            <h4 data-i18n="projects.contributionTitle">Mi contribución</h4>
+
+                            <p data-i18n="projects.contribution">
+                                Como Project Manager, participé en la planificación,
+                                organización y coordinación del equipo de trabajo.
+                                También asumí responsabilidades en el área técnica,
+                                participando directamente en el desarrollo de la
+                                plataforma y la implementación de sus funcionalidades.
+                            </p>
+
+                        </div>
+
+                        <h4 data-i18n="projects.technologies">Tecnologías del proyecto</h4>
+
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>React</span>
+                            <span>Tailwind CSS</span>
+                            <span>Firebase</span>
+                            <span>Figma</span>
+                            <span>GitHub</span>
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="https://github.com/JonathanG09-I/Carthy"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+
+                                <i class="fab fa-github"></i>
+                                <span data-i18n="projects.repository">Ver repositorio</span>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="project-card project-placeholder">
+
+                    <div class="project-header">
+                        <span class="project-category" data-i18n="projects.otherProjects">
+                            OTROS PROYECTOS
+                        </span>
+                        <span class="project-number">02</span>
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3 data-i18n="projects.comingSoon">Próximamente</h3>
+
+                        <p class="project-description" data-i18n="projects.futureDescription">
+                            Aquí agregaré otros proyectos, ejercicios y trabajos
+                            realizados durante mi formación.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
         </section>
+
+
+
+
+<!-- CERTIFICACIONES -->
+
+        <section class="certifications section" id="certificaciones">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-subtitle" data-i18n="certifications.eyebrow">FORMACIÓN</span>
+                    <h2 data-i18n="certifications.title">Certificaciones</h2>
+                    <p data-i18n="certifications.description">
+                        Credenciales que respaldan mis conocimientos y formación técnica.
+                    </p>
+                </div>
+
+                <div class="certifications-grid">
+
+                    <!-- Excel Associate -->
+                    <div class="certification-card">
+                        <div class="certification-info">
+                            <a href="assets/certifications/excel-associate.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="certificate-link"
+                            data-i18n="certifications.pdf">
+                                Ver certificado PDF ↗
+                            </a>
+
+                            <span class="certification-type">MICROSOFT</span>
+                            <h3>MOS Excel Associate</h3>
+                            <p>Microsoft 365 Apps</p>
+
+                            <span class="certification-status completed"
+                                data-i18n="certifications.completed">Completado</span>
+
+                            <a href="https://www.credly.com/badges/da1f9318-8cc8-43b3-864e-5f835178b16b"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="certifications.credential">
+                                Ver credencial ↗
+                            </a>
+                        </div>
+
+                        <div class="badge-image">
+                            <a href="https://www.credly.com/badges/da1f9318-8cc8-43b3-864e-5f835178b16b"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                <img src="assets/certifications/excel-associate.png"
+                                    alt="Insignia MOS Excel Associate">
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Excel Expert -->
+                    <div class="certification-card">
+                        <div class="certification-info">
+                            <a href="assets/certifications/excel-expert.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="certificate-link"
+                            data-i18n="certifications.pdf">
+                                Ver certificado PDF ↗
+                            </a>
+
+                            <span class="certification-type">MICROSOFT</span>
+                            <h3>MOS Excel Expert</h3>
+                            <p>Microsoft 365 Apps</p>
+
+                            <span class="certification-status completed"
+                                data-i18n="certifications.completed">Completado</span>
+
+                            <a href="https://www.credly.com/badges/c161842a-e434-42a2-b18a-820a3d9d8acb"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="certifications.credential">
+                                Ver credencial ↗
+                            </a>
+                        </div>
+
+                        <div class="badge-image">
+                            <a href="https://www.credly.com/badges/c161842a-e434-42a2-b18a-820a3d9d8acb"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                <img src="assets/certifications/excel-expert.png"
+                                    alt="Insignia MOS Excel Expert">
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Python Essentials 1 -->
+                    <div class="certification-card">
+                        <div class="certification-info">
+                            <a href="assets/certifications/python-essentials-1.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="certificate-link"
+                            data-i18n="certifications.pdf">
+                                Ver certificado PDF ↗
+                            </a>
+
+                            <span class="certification-type">CISCO NETWORKING ACADEMY</span>
+                            <h3>Python Essentials 1</h3>
+                            <p data-i18n="certifications.python1">
+                                Fundamentos de programación con Python
+                            </p>
+
+                            <span class="certification-status completed"
+                                data-i18n="certifications.completed">Completado</span>
+
+                            <a href="https://www.credly.com/badges/1a4d798d-6e28-4f9c-a42b-0a2de3118428"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="certifications.credential">
+                                Ver credencial ↗
+                            </a>
+                        </div>
+
+                        <div class="badge-image">
+                            <a href="https://www.credly.com/badges/1a4d798d-6e28-4f9c-a42b-0a2de3118428"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                <img src="assets/certifications/python-essentials-1.png"
+                                    alt="Insignia Python Essentials 1">
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Python Essentials 2 -->
+                    <div class="certification-card">
+                        <div class="certification-info">
+                            <a href="assets/certifications/python-essentials-2.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="certificate-link"
+                            data-i18n="certifications.pdf">
+                                Ver certificado PDF ↗
+                            </a>
+
+                            <span class="certification-type">CISCO NETWORKING ACADEMY</span>
+                            <h3>Python Essentials 2</h3>
+                            <p data-i18n="certifications.python2">
+                                Continuación de la formación en Python
+                            </p>
+
+                            <span class="certification-status completed"
+                                data-i18n="certifications.completed">Completado</span>
+
+                            <a href="https://www.credly.com/badges/2ede252f-0416-45ef-bf7e-e0267e2ef42d"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="certifications.credential">
+                                Ver credencial ↗
+                            </a>
+                        </div>
+
+                        <div class="badge-image">
+                            <a href="https://www.credly.com/badges/2ede252f-0416-45ef-bf7e-e0267e2ef42d"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                <img src="assets/certifications/python-essentials-2.png"
+                                    alt="Insignia Python Essentials 2">
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
 
     </main>
 
-    <!-- Pie de página -->
-    <footer class="footer">
-        <p>© 2026 Jonathan González. Todos los derechos reservados.</p>
-    </footer>
 
+    <!-- PIE DE PÁGINA -->
+    
+        <footer class="footer" id="footer">
+
+            <div class="footer-content">
+
+                <h2 class="footer-contact-title" data-i18n="footer.title">
+                    Conectemos<span>.</span>
+                </h2>
+
+                <p class="footer-description" data-i18n="footer.description">
+                    Estoy abierto a conectar con personas interesadas en la tecnología,
+                    el desarrollo de software y el aprendizaje continuo.
+                </p>
+
+                <div class="footer-socials">
+
+                    <a href="mailto:jonathan.gonzalez.tech@gmail.com"
+                    aria-label="Correo electrónico"
+                    data-i18n-aria="footer.email">
+                        <i class="fas fa-envelope"></i>
+                        <span data-i18n="footer.email">Correo</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/jonathan-gonz%C3%A1lez-7619393b4/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <a href="https://github.com/JonathanG09-I"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+
+                    <a href="tel:+50764460147"
+                    aria-label="Teléfono"
+                    data-i18n-aria="footer.phone">
+                        <i class="fas fa-phone"></i>
+                        <span data-i18n="footer.phone">Teléfono</span>
+                    </a>
+
+                </div>
+
+                <a href="#inicio" class="footer-logo">
+                    Jonathan<span>.</span>
+                </a>
+
+                <p class="footer-tagline" data-i18n="footer.tagline">
+                    Desarrollo, tecnología y aprendizaje continuo.
+                </p>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p data-i18n="footer.copyright">
+                    © 2026 Jonathan González. Todos los derechos reservados.
+                </p>
+
+                <a href="#inicio" data-i18n="footer.backToTop">
+                    Volver al inicio ↑
+                </a>
+
+            </div>
+
+        </footer>
+
+
+
+    <!-- JavaScript principal -->
     <script src="js/main.js"></script>
 
+    <!-- Sistema de idiomas -->
+    <script src="js/translations.js"></script>
 
-<script
-    type="text/javascript"
-    async
-    src="https://cdn.credly.com/assets/utilities/embed.js">
-</script>
+    <!-- Credly -->
+    <script
+        type="text/javascript"
+        async
+        src="https://cdn.credly.com/assets/utilities/embed.js">
+    </script>
 
 </body>
 </html>
