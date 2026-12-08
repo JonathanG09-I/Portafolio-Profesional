@@ -1481,3 +1481,81 @@ body {
 #certificaciones h2 {
     color: var(--white);
 }
+
+
+/* ==============================
+   SCROLL REVEAL
+================================= */
+
+/* Estado inicial de los elementos */
+html.reveal-ready .reveal,
+html.reveal-ready .reveal-left,
+html.reveal-ready .reveal-right,
+html.reveal-ready .reveal-stagger > * {
+    opacity: 0;
+    transition:
+        opacity 0.7s ease,
+        translate 0.7s ease;
+}
+
+/* Entrada desde abajo */
+html.reveal-ready .reveal,
+html.reveal-ready .reveal-stagger > * {
+    translate: 0 25px;
+}
+
+/* Entrada desde la izquierda */
+html.reveal-ready .reveal-left {
+    translate: -30px 0;
+}
+
+/* Entrada desde la derecha */
+html.reveal-ready .reveal-right {
+    translate: 30px 0;
+}
+
+/* Elementos visibles */
+html.reveal-ready .reveal.is-visible,
+html.reveal-ready .reveal-left.is-visible,
+html.reveal-ready .reveal-right.is-visible,
+html.reveal-ready .reveal-stagger > *.is-visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+/* Aparición escalonada de tarjetas */
+html.reveal-ready .reveal-stagger > *:nth-child(1) {
+    transition-delay: 0.05s;
+}
+
+html.reveal-ready .reveal-stagger > *:nth-child(2) {
+    transition-delay: 0.15s;
+}
+
+html.reveal-ready .reveal-stagger > *:nth-child(3) {
+    transition-delay: 0.25s;
+}
+
+html.reveal-ready .reveal-stagger > *:nth-child(4) {
+    transition-delay: 0.35s;
+}
+
+html.reveal-ready .reveal-stagger > *:nth-child(5) {
+    transition-delay: 0.45s;
+}
+
+html.reveal-ready .reveal-stagger > *:nth-child(6) {
+    transition-delay: 0.55s;
+}
+
+/* Accesibilidad: reducir movimiento */
+@media (prefers-reduced-motion: reduce) {
+    html.reveal-ready .reveal,
+    html.reveal-ready .reveal-left,
+    html.reveal-ready .reveal-right,
+    html.reveal-ready .reveal-stagger > * {
+        opacity: 1;
+        translate: none;
+        transition: none;
+    }
+}
