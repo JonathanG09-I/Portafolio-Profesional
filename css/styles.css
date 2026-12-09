@@ -91,9 +91,9 @@ body {
 }
 
 .container {
-    width: 90%;
-    max-width: 1150px;
-    margin: auto;
+    width: 92%;
+    max-width: 1400px;
+    margin: 0 auto;
 }
 
 /* ==============================
@@ -177,42 +177,52 @@ body {
    PRESENTACIÓN PRINCIPAL
 ================================= */
 
+
 .hero {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+
     min-height: 570px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 40px;
+
     padding-top: 60px;
     padding-bottom: 60px;
+    padding-left: max(4%, calc((100% - 1400px) / 2));
+    padding-right: max(4%, calc((100% - 1400px) / 2));
 
-    /* Nuevo fondo */
     position: relative;
     isolation: isolate;
 }
 
+
 /* Fondo oscuro de ancho completo */
+
 .hero::before {
     content: "";
     position: absolute;
     z-index: -1;
+
     top: 0;
+    right: 0;
     bottom: 0;
-    left: 50%;
-    width: 100vw;
-    transform: translateX(-50%);
+    left: 0;
+
     background:
-    radial-gradient(
-        ellipse at 15% 45%,
-        rgba(181, 43, 56, 0.16),
-        transparent 45%
-    ),
-    radial-gradient(
-        ellipse at 85% 20%,
-        rgba(181, 43, 56, 0.09),
-        transparent 40%
-    ),
-    var(--navy);
+        radial-gradient(
+            ellipse at 15% 45%,
+            rgba(181, 43, 56, 0.16),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 85% 20%,
+            rgba(181, 43, 56, 0.09),
+            transparent 40%
+        ),
+        var(--navy);
 }
 
 
@@ -656,33 +666,37 @@ body {
     grid-template-columns: 1.3fr 1fr;
     gap: 50px;
     align-items: start;
-    margin-top: 30px;
+    margin-top: 35px;
 }
 
 .about-text p {
     color: var(--gray);
-    margin-bottom: 18px;
+    margin-bottom: 20px;
     line-height: 1.9;
+    font-size: 15px;
 }
 
 .about-card {
-    background: var(--background);
-    border: 1px solid #E2E8F0;
-    border-radius: 12px;
-    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: background 0.3s ease, border-color 0.3s ease;
 }
 
 .about-card h3 {
     font-size: 19px;
-    margin-bottom: 25px;
+    margin-bottom: 22px;
+    color: var(--white);
 }
 
 .about-item {
     display: flex;
     flex-direction: column;
-    gap: 5px;
-    padding: 15px 0;
-    border-bottom: 1px solid #E2E8F0;
+    gap: 7px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
 }
 
 .about-item:last-child {
@@ -690,7 +704,7 @@ body {
 }
 
 .about-label {
-    color: var(--blue);
+    color: var(--red);
     font-size: 12px;
     font-weight: bold;
     text-transform: uppercase;
@@ -698,12 +712,94 @@ body {
 }
 
 .about-item strong {
+    color: var(--white);
     font-size: 15px;
 }
 
 .about-item small {
     color: var(--gray);
+    font-size: 13px;
+    line-height: 1.6;
 }
+
+
+/* Introducción destacada */
+
+.about-text .about-intro {
+    color: var(--white);
+    font-size: 17px;
+    line-height: 1.8;
+    padding-left: 18px;
+    border-left: 2px solid var(--red);
+    margin-bottom: 25px;
+}
+
+.about-text p:not(.about-intro) {
+    color: var(--gray);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+
+
+/* ==============================
+   FORMACIÓN ACADÉMICA COMPACTA
+================================= */
+
+
+/* Línea de tiempo académica */
+
+.about-timeline {
+    position: relative;
+    padding-left: 25px;
+}
+
+.timeline-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 5px 0 25px 20px;
+    border-left: 1px solid var(--border);
+}
+
+.timeline-item:last-child {
+    border-left: 1px solid transparent;
+    padding-bottom: 5px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -6px;
+    top: 7px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--red);
+    box-shadow: 0 0 12px rgba(224, 68, 80, 0.3);
+}
+
+.timeline-item strong {
+    color: var(--white);
+    font-size: 15px;
+}
+
+.timeline-item small {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+
+/* Adaptación móvil */
+@media (max-width: 500px) {
+    .about-card .about-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
 
 /* Adaptación móvil */
 @media (max-width: 800px) {
@@ -775,84 +871,153 @@ body {
 }
 
 
+
 /* ==============================
    HABILIDADES TÉCNICAS
 ================================= */
 
-.section-description {
-    color: var(--gray);
-    max-width: 650px;
-    margin-bottom: 35px;
-}
-
-
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 22px;
-    margin-top: 30px;
+    margin-top: 35px;
+    align-items: stretch;
 }
 
 .skill-card {
+    display: flex;
+    flex-direction: column;
     padding: 28px;
+    min-height: 260px;
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 12px;
-    transition: transform 0.3s ease, border-color 0.3s ease,
+    border-radius: 14px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
                 box-shadow 0.3s ease;
+}
+
+/* Detalle decorativo superior */
+.skill-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        var(--red),
+        transparent
+    );
+    opacity: 0;
+    transition: opacity 0.3s ease;
 }
 
 .skill-card:hover {
     transform: translateY(-5px);
-    border-color: rgba(224, 68, 80, 0.55);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    border-color: rgba(224, 68, 80, 0.45);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
 }
 
+.skill-card:hover::before {
+    opacity: 1;
+}
+
+/* Iconos */
 .skill-icon {
-    width: 45px;
-    height: 45px;
+    width: 48px;
+    height: 48px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(224, 68, 80, 0.12);
+    background: rgba(224, 68, 80, 0.10);
     color: var(--red);
     border: 1px solid rgba(224, 68, 80, 0.25);
-    border-radius: 9px;
+    border-radius: 11px;
     font-weight: bold;
-    margin-bottom: 20px;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.skill-icon svg {
+    width: 23px;
+    height: 23px;
+    display: block;
 }
 
 .skill-card h3 {
-    font-size: 19px;
-    margin-bottom: 8px;
+    font-size: 18px;
+    margin-bottom: 10px;
     color: var(--white);
 }
 
 .skill-card p {
     color: var(--silver);
     font-size: 14px;
-    margin-bottom: 20px;
+    line-height: 1.7;
+    margin-bottom: 22px;
 }
+
+
+/* ==============================
+   ETIQUETAS TECNOLÓGICAS
+================================= */
 
 .skill-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 9px;
+    margin-top: auto;
 }
 
 .skill-tags span {
+    display: inline-flex;
+    align-items: center;
     background: var(--tag-bg);
     border: 1px solid var(--tag-border);
-    color: var(--silver);
-    padding: 6px 11px;
-    border-radius: 5px;
+    color: var(--white);
+    padding: 7px 12px;
+    border-radius: 6px;
     font-size: 12px;
-    font-weight: 600;
+    font-weight: 500;
+    transition: background 0.25s ease,
+                border-color 0.25s ease,
+                color 0.25s ease,
+                transform 0.25s ease;
 }
 
-@media (max-width: 700px) {
+.skill-tags span:hover {
+    background: rgba(224, 68, 80, 0.12);
+    border-color: var(--red);
+    color: var(--red);
+    transform: translateY(-2px);
+}
+
+
+.skill-card:hover .skill-tags span {
+    border-color: rgba(224, 68, 80, 0.25);
+}
+
+/* Tablet */
+@media (max-width: 950px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Móvil */
+@media (max-width: 600px) {
     .skills-grid {
         grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .skill-card {
+        min-height: auto;
+        padding: 24px;
     }
 }
 

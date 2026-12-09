@@ -120,7 +120,7 @@
 
                 <div class="about-text reveal-left">
 
-                    <p data-i18n="about.p1">
+                    <p class="about-intro" data-i18n="about.p1">
                         Soy Bachiller en Informática, interesado en la programación,
                         el desarrollo de software y las tecnologías digitales.
                     </p>
@@ -142,35 +142,45 @@
 
                 </div>
 
+                
+                
+                
                 <div class="about-card reveal-right">
 
                     <h3 data-i18n="about.education">Formación académica</h3>
 
-                    <div class="about-item">
-                        <span class="about-label" data-i18n="about.level">
-                            Nivel académico
-                        </span>
-                        <strong data-i18n="about.degree">Bachiller en Informática</strong>
-                        <small data-i18n="about.graduated">Graduado</small>
-                    </div>
+                    <div class="about-timeline">
 
-                    <div class="about-item">
-                        <span class="about-label" data-i18n="about.additional">
-                            Formación complementaria
-                        </span>
-                        <strong data-i18n="about.program">Programa ¡Supérate!</strong>
-                        <small data-i18n="about.completed">Programa completado</small>
-                    </div>
+                        <div class="timeline-item">
+                            <span class="about-label" data-i18n="about.level">
+                                Nivel académico
+                            </span>
+                            <strong data-i18n="about.degree">Bachiller en Informática</strong>
+                            <small data-i18n="about.graduated">Graduado</small>
+                        </div>
 
-                    <div class="about-item">
-                        <span class="about-label" data-i18n="about.language">
-                            Idioma
-                        </span>
-                        <strong data-i18n="about.english">Inglés B1</strong>
-                        <small data-i18n="about.levelIntermediate">Nivel intermedio</small>
+                        <div class="timeline-item">
+                            <span class="about-label" data-i18n="about.additional">
+                                Formación complementaria
+                            </span>
+                            <strong data-i18n="about.program">Programa ¡Supérate!</strong>
+                            <small data-i18n="about.completed">Programa completado</small>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="about-label" data-i18n="about.language">
+                                Idioma
+                            </span>
+                            <strong data-i18n="about.english">Inglés B1</strong>
+                            <small data-i18n="about.levelIntermediate">Nivel intermedio</small>
+                        </div>
+
                     </div>
 
                 </div>
+
+
+
 
             </div>
 
@@ -188,14 +198,27 @@
                 durante mi formación académica y experiencia en proyectos.
             </p>
 
+            
             <div class="skills-grid reveal-stagger">
 
+                <!-- Programación -->
                 <article class="skill-card">
-                    <div class="skill-icon">&lt;/&gt;</div>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="m8 8-4 4 4 4"/>
+                            <path d="m16 8 4 4-4 4"/>
+                            <path d="m14 4-4 16"/>
+                        </svg>
+                    </div>
+
                     <h3 data-i18n="skills.programming.title">Programación</h3>
                     <p data-i18n="skills.programming.description">
                         Fundamentos de programación y desarrollo de aplicaciones.
                     </p>
+
                     <div class="skill-tags">
                         <span>Python</span>
                         <span>Flet</span>
@@ -203,12 +226,25 @@
                     </div>
                 </article>
 
+                <!-- Desarrollo web -->
                 <article class="skill-card">
-                    <div class="skill-icon">WEB</div>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20"/>
+                            <path d="M12 2a15 15 0 0 1 0 20"/>
+                            <path d="M12 2a15 15 0 0 0 0 20"/>
+                        </svg>
+                    </div>
+
                     <h3 data-i18n="skills.web.title">Desarrollo web</h3>
                     <p data-i18n="skills.web.description">
                         Conocimientos en creación de sitios y aplicaciones web.
                     </p>
+
                     <div class="skill-tags">
                         <span>HTML</span>
                         <span>CSS</span>
@@ -217,12 +253,24 @@
                     </div>
                 </article>
 
+                <!-- Ofimática -->
                 <article class="skill-card">
-                    <div class="skill-icon">EX</div>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M3 9h18M9 21V9"/>
+                            <path d="m12 12 6 6m0-6-6 6"/>
+                        </svg>
+                    </div>
+
                     <h3 data-i18n="skills.office.title">Ofimática</h3>
                     <p data-i18n="skills.office.description">
                         Gestión de datos, documentos y presentaciones.
                     </p>
+
                     <div class="skill-tags">
                         <span>Microsoft Excel</span>
                         <span>Word</span>
@@ -230,24 +278,46 @@
                     </div>
                 </article>
 
+                <!-- Diseño digital -->
                 <article class="skill-card">
-                    <div class="skill-icon">UI</div>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 1.5-3.3 1.5 1.5 0 0 1 1.2-2.7H18a3 3 0 0 0 3-3c0-5-4-9-9-9Z"/>
+                            <path d="M7.5 11h.01M10 7.5h.01M15 8.5h.01"/>
+                        </svg>
+                    </div>
+
                     <h3 data-i18n="skills.design.title">Diseño digital</h3>
                     <p data-i18n="skills.design.description">
                         Creación de recursos gráficos y prototipos de interfaces.
                     </p>
+
                     <div class="skill-tags">
                         <span>Canva</span>
                         <span>Figma</span>
                     </div>
                 </article>
 
+                <!-- Herramientas de desarrollo -->
                 <article class="skill-card">
-                    <div class="skill-icon">DEV</div>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="m4 17 6-6-6-6"/>
+                            <path d="M12 19h8"/>
+                        </svg>
+                    </div>
+
                     <h3 data-i18n="skills.tools.title">Herramientas de desarrollo</h3>
                     <p data-i18n="skills.tools.description">
                         Entornos de programación y control de versiones.
                     </p>
+
                     <div class="skill-tags">
                         <span>VS Code</span>
                         <span>Git</span>
@@ -256,12 +326,25 @@
                     </div>
                 </article>
 
+                <!-- Soporte técnico -->
                 <article class="skill-card">
-                    <div class="skill-icon">IT</div>
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <rect x="3" y="4" width="18" height="13" rx="2"/>
+                            <path d="M8 21h8M12 17v4"/>
+                            <circle cx="18" cy="8" r="2"/>
+                            <path d="m18 5 1-1m-1 7 1 1m-4-4h-1"/>
+                        </svg>
+                    </div>
+
                     <h3 data-i18n="skills.support.title">Soporte técnico</h3>
                     <p data-i18n="skills.support.description">
                         Asistencia, mantenimiento y configuración de equipos informáticos.
                     </p>
+
                     <div class="skill-tags">
                         <span data-i18n="skills.support.tag1">Diagnóstico</span>
                         <span data-i18n="skills.support.tag2">Mantenimiento</span>
@@ -271,6 +354,7 @@
                 </article>
 
             </div>
+
         </section>
 
 
